@@ -8,6 +8,10 @@ SEACR calls enrichment peaks from bedGraph tracks for CUT&RUN and related sparse
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+SEACR 1.3 provides `seacr` as an alias for `SEACR_1.3.sh`, with the companion `SEACR_1.3.R` script for threshold calculations. It expects prepared fragment-level bedGraph input. Aligners and SAMtools are separate.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
